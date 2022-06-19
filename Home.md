@@ -13,6 +13,8 @@ Then `Add Reference...` then `Browse...` and navigate to `ModDifficultyLibrary.d
 ## Creating a Difficulty
 
 Classes derived from `ModDifficulty` are registered as difficulties automatically.
+All of the below *should* be overridden by your `ModDifficulty` class.
+They aren't required to.
 
 | Name | Label | Type | Description |
 | --- | --- | --- | --- |
